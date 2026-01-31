@@ -1,0 +1,24 @@
+/* stylelint-disable */
+/* eslint-disable */
+/* eslint-disable-next-line css/no-unknown-at-rules */
+@tailwind base;
+/* eslint-disable-next-line css/no-unknown-at-rules */
+@tailwind components;
+/* eslint-disable-next-line css/no-unknown-at-rules */
+@tailwind utilities;
+/* eslint-enable */
+/* stylelint-enable */
+
+/* Classes personnalisées pour barres de progression dynamiques */
+.progress-bar {
+  height: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #10b981, #3b82f6);
+  transition: transform 0.3s ease-out;
+  transform-origin: left;
+  width: 100%;
+}
+
+html, body {
+  overflow-x: hidden;
+}
